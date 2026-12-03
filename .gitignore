@@ -1,7 +1,11 @@
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
 venv/
 .env
-dataset/images/
+*.log
 models/*.pth
-outputs/
+outputs/rag_index/
+logs/tensorboard/
+dataset/images/*
+!dataset/images/.gitkeep
