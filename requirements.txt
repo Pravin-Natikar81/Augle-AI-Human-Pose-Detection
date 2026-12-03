@@ -1,0 +1,8 @@
+playwright
+opencv-python
+numpy
+Pillow
+requests
+tqdm
+torch
+torchvision
